@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacts</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="main-nav">
+        <img src="assets/images/su_banner.gif" alt="Banner" />
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main class="content">
+        <h2>Contact Us:</h2>
+
+        <form action="">
+          <fieldset>
+            <legend>Form 1:</legend>
+            <label for="fn">First Name*: </label>
+            <input type="text" id="fn" max="25" required />
+            <br />
+            <br />
+            <label for="ln">Last Name*: </label>
+            <input type="text" id="ln" max="25" required />
+            <br />
+            <br />
+            <label for="email">Email*: </label>
+            <input type="text" id="email" max="35" required />
+            <br />
+            <br />
+            <input type="checkbox" name="" id="classic" />
+            <label for="classic">Classic</label>
+            <br />
+            <br />
+            <input type="checkbox" name="" id="jazz" />
+            <label for="jazz">Jazz</label>
+            <br />
+            <br />
+            <input type="checkbox" name="" id="blues" />
+            <label for="blues">Blues</label>
+            <br />
+            <br />
+            <input type="checkbox" name="" id="instrumental" />
+            <label for="instrumental">Instrumental</label>
+          </fieldset>
+          <br />
+          <fieldset>
+            <legend>Form 2:</legend>
+            <label for="how">How did you hear about us?</label>
+            <select name="" id="how">
+              <option value="webstite">Our webstite</option>
+              <option value="friends">Friends</option>
+              <option value="tv">Tv adv.</option>
+              <option value="other">Other</option>
+            </select>
+            <br />
+            <br />
+            <label for="recommend"
+              >Would you recommend us to your friends?</label
+            >
+            <div>
+              <input type="radio" name="choice" id="yes" checked />
+              <label for="yes">Yes</label>
+              <input type="radio" name="choice" id="no" />
+              <label for="no">No</label>
+              <input type="radio" name="choice" id="maybe" />
+              <label for="maybe">Maybe</label>
+            </div>
+            <br />
+            <label for="request">Your request:</label>
+            <br />
+            <textarea id="request"></textarea>
+            <br />
+            <br />
+            <input type="checkbox" name="" id="sign" checked />
+            <label for="sign">Sign me up for email updates</label>
+            <br />
+            <br />
+            <input type="submit" value="Submit" />
+          </fieldset>
+        </form>
+
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2885.865814516074!2d-79.39463140816417!3d43.671760476725574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b2e0b64e1140d%3A0xd11156503e310196!2sSpa%20at%20Four%20Seasons%20Toronto!5e0!3m2!1spt-BR!2sbr!4v1758931887892!5m2!1spt-BR!2sbr"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </main>
+      <footer>
+        Copyright © 2023 ILAC and EFREI Paris – HTML-CSS major lab-work -
+        created by: Renan Luna - All rights reserved
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  color: #ff0000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+}
+
+body {
+  background-image: url('../assets/images/dark-wood2.jpg');
+}
+
+.container {
+  width: 950px;
+  max-width: 1300px;
+  margin: auto;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  text-align: center;
+  display: block;
+  justify-content: center;
+  background-color: #7fffd4;
+}
+
+.content {
+  line-height: 1.4em;
+  padding: 10px;
+}
+
+header,
+nav,
+footer {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+nav > ul {
+  margin: 0;
+  padding: 5px;
+}
+
+nav > ul > li {
+  display: inline-block;
+  margin: 40px;
+  text-transform: uppercase;
+}
+
+a {
+  color: #e20000;
+}
+
+a:link {
+  color: #0000ff;
+}
+
+a:visited {
+  color: #a020f0;
+}
+
+a:hover {
+  color: #008000;
+}
+
+a:active {
+  color: #ffff00;
+}
+
+h1,
+h2,
+h3 {
+  margin: 10px;
+  text-transform: uppercase;
+  color: #a020f0;
+}
+
+.img-centre {
+  display: block;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  padding: 2px;
+}
+
+video {
+  justify-content: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+table {
+  width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  border-collapse: collapse;
+}
+
+table,
+th,
+td {
+  border: 1px solid;
+}
+
+td {
+  text-align: left;
+  width: 400px;
+}
+
+th,
+td {
+  padding-left: 2px;
+  padding-right: 2px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  background-color: #fff;
+}
+
+table > thead > tr > th {
+  text-transform: uppercase;
+}
+
+tfoot > tr > th {
+  text-transform: uppercase;
+}
+
+td {
+  font-weight: bold;
+}
+
+footer {
+  font-size: 16px;
+  text-align: center;
+  padding-top: 1px;
+  padding-bottom: 1px;
+  padding-right: 0;
+  padding-right: 0;
+}
+
+iframe {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  display: block;
+  margin: 0 auto;
+}
+
+fieldset {
+  width: 500px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  justify-content: center;
+  border-style: dotted;
+  margin: auto;
+  background-color: #0000ff;
+}
+
+legend {
+  font-style: italic;
+  color: #ff0000;
+  background-color: #ffff00;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 10px;
+  margin-right: 10px;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-radius: 10px;
+}
+
+input[type='submit'] {
+  border-radius: 15px;
+  padding: 5px;
+  background-color: #008000;
+  color: #e20000;
+}
+
+input[type='submit']:hover {
+  border-radius: 15px;
+  padding: 5px;
+  color: #0000ff;
+  background-color: #ffff00;
+  cursor: pointer;
+}
